@@ -1,0 +1,34 @@
+{
+  "expo": {
+    "name": "Prayatna",
+    "slug": "prayatna",
+    "scheme": "prayatna",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "backgroundColor": "#0B0810",
+    "android": {
+      "package": "com.jugaadlabs.prayatna",
+      "adaptiveIcon": { "backgroundColor": "#0B0810" },
+      "permissions": ["VIBRATE", "POST_NOTIFICATIONS", "ACTIVITY_RECOGNITION"],
+      "allowBackup": false
+    },
+    "ios": { "bundleIdentifier": "com.jugaadlabs.prayatna" },
+    "web": {
+      "bundler": "metro",
+      "output": "single",
+      "name": "Prayatna",
+      "shortName": "Prayatna",
+      "themeColor": "#0B0810",
+      "backgroundColor": "#0B0810",
+      "description": "One quest a day. Become strong. Body, mind and roots in one daily habit. Offline, no account. From Jugaad Labs."
+    },
+    "plugins": [
+      "expo-router",
+      "expo-audio",
+      ["expo-notifications", { "color": "#C3A469" }]
+    ],
+    "experiments": { "typedRoutes": false }
+  }
+}
